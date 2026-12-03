@@ -11,6 +11,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 </div>
 
 **I'm also an indie game fan (favorite is Omori and OneShot) if you want to know**
+**update:** i finally watching animes now (first one i watched was bocchi the rock dat was funny tho)
 
 *(i love indie games)*
 
@@ -18,6 +19,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 My favorite character is **Niko and Alula** :)
 
 Honorable Mention: **Aubrey** (from OMORI)
+Honorable Mention 2.0: **Hitori Gotoh**
 
 ## Statistics
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ashyraffa32&show_icons=true&theme=dark&title_color=ffc0cb)
