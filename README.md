@@ -12,7 +12,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 
 **I'm also an indie game fan (favorite is Omori and OneShot, and UTDR) if you want to know**
 
-**update:** i finally watching animes now (first one i watched was bocchi the rock dat was funny tho)
+**update:** i finally watching animes now (first one i watched was **Bocchi The Rock!** dat was funny tho)
 
 fav anime character: **Hitori Gotoh** (she's silly as fuck)
 
