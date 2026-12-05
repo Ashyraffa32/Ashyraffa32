@@ -13,7 +13,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 
 **I'm an indie game fan (favorite is Omori and OneShot, and UTDR) if you want to know**
 
-fav game character: **Aubrey** (from omori)
+*fav game character: **Aubrey** (from Omori) and **Niko** (from OneShot)*
 
 ## Updates?
 i finally watching animes now (the first anime i watched was **Bocchi The Rock!**)
