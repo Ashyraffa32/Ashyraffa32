@@ -5,6 +5,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 **I'm [Ashyraffa](https://ashyraffa32.github.io), but you can call me Ashy. In my TikTok/IG i was called Ahab.**
 * 🌐 Middle front-end web developer
 * 🖥️ Junior software developer
+* 📓 Somehow know a lot about Windows
 
 <div align="left">
 <a href="https://www.tiktok.com/@ahab_14"><img src="https://img.shields.io/badge/TikTok-ahab (oneshot) -ff0050?style=for-the-badge&logo=tiktok"></a>
