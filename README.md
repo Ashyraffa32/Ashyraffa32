@@ -26,7 +26,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 
 *fav game character: **Aubrey** (from Omori) and **Niko** (from OneShot)*
 
-### Updates?
+# Updates?
 i finally watching animes now (the first anime i watched was **Bocchi The Rock!**)
 
 fav anime character: **Hitori Gotoh** (she's silly as hell relatable too)
