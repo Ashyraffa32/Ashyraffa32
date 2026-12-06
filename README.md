@@ -7,7 +7,7 @@ I usually code and built web as a hobby, I also built softwares, too.
 * 🖥️ Junior software developer
 * 📓 Somehow know a lot about Windows
 
-### Tech & Tools I Learned:
+### Tech & Tools I Learn Right Now:
 ![HTML5](https://shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
