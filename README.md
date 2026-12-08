@@ -18,11 +18,6 @@ I usually code and built web as a hobby, I also built softwares, too.
 
 ### More About Me
 
-<div align="left">
-<a href="https://www.tiktok.com/@ahab_14"><img src="https://img.shields.io/badge/TikTok-ahab (oneshot) -ff0050?style=for-the-badge&logo=tiktok"></a>
-<a href="https://www.tiktok.com/@guitarherofanboyy"><img src="https://img.shields.io/badge/TikTok-ishmael (bocchi the rock!) -ff0050?style=for-the-badge&logo=tiktok"></a> 
-</div>
-
 **I'm an indie game fan (favorite is Omori and OneShot, and UTDR) if you want to know**
 
 *fav game character: **Aubrey** (from Omori) and **Niko** (from OneShot)*
